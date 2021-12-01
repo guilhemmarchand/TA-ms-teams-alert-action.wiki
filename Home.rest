@@ -1,0 +1,16 @@
+Welcome to the Splunk Microsoft Teams messages publication addon documentation
+==============================================================================
+
+**This application provides alert actions for Microsoft Teams messages publication to allows advanced messages publication from Splunk, including:**
+
+- Markdown support
+- Defining options globally or on a per alert basis (per alert override)
+- Defining comma separated list of fields which will be dynamically used to generated the markdown supported publication
+- Choosing icon link for message publication
+- Activating potential link action and defining its link
+
+.. image:: img/overview.png
+   :alt: overview.png
+   :align: center
+   :width: 1000px
+   :class: with-border
