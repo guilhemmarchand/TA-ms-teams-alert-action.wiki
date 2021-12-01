@@ -41,7 +41,7 @@ Overview:
 About
 -----
 
-about.html
+https://github.com/guilhemmarchand/TA-ms-teams-alert-action/wiki/about
 
 Deployment and configuration:
 =============================
