@@ -9,7 +9,7 @@ Welcome to the Splunk Microsoft Teams messages publication addon documentation
 - Choosing icon link for message publication
 - Activating potential link action and defining its link
 
-.. image:: docs/img/overview.png
+.. image:: TA-ms-teams-alert-action/docs/img/overview.png
    :alt: overview.png
    :align: center
    :width: 1000px
